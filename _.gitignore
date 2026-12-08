@@ -1,0 +1,8 @@
+# Nunca versionar credenciais ou chaves
+*.pem
+*.ppk
+.aws/
+credentials
+*.tfstate
+*.tfstate.*
+.terraform/
