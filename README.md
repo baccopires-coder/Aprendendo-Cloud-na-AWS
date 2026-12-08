@@ -2,9 +2,9 @@
 
 Por Bacco Pires
 
-Sou iniciante em cloud e documento aqui o que pratico em laboratórios da AWS: o que fiz, o que aprendi, onde errei e como eu evoluiria cada exercício em produção.
+Estou estudando cloud computing na Escola da Nuvem,  e documentando os aprendizados, desafios e descobertas que surgem a partir dos laboratórios da AWS.
 
-O repositório segue a ordem em que as dúvidas surgem. Primeiro aprendo a conversar com um servidor Linux, depois a cuidar dele, a automatizar o trabalho repetitivo e, por fim, a conectá-lo à internet.
+O repositório segue a ordem em que as as práticas são executadas e as dúvidas surgem.  
 
 ## O caminho
 
@@ -29,7 +29,7 @@ A lista completa está em [proximos-passos](proximos-passos.md). Em resumo: alar
 ## Observações
 
 - Faço os exercícios no Ubuntu via WSL, em um computador com Windows. Os ajustes que isso exigiu estão na [etapa 1](etapa-1-terminal-linux.md).
-- Os exercícios vêm de uma plataforma de treinamento. Aqui descrevo o que fiz e aprendi com minhas palavras, sem reproduzir os roteiros.
+- Os exercícios vêm de uma plataforma de treinamento. Aqui descrevo o que fiz e aprendi.
 - Nenhuma credencial, IP ou identificador de conta é publicado neste repositório.
 
 ## Contato
