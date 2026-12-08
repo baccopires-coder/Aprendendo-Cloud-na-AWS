@@ -2,9 +2,9 @@
 
 Por Bacco Pires
 
-Estou estudando cloud computing na Escola da Nuvem,  e documentando os aprendizados, desafios e descobertas que surgem a partir dos laboratórios da AWS.
+Estou estudando cloud computing na Escola da Nuvem e documentando os aprendizados, desafios e descobertas que surgem a partir dos laboratórios da AWS.
 
-O repositório segue a ordem em que as as práticas são executadas e as dúvidas surgem.  
+O repositório segue a ordem em que as práticas são executadas e as dúvidas surgem. 
 
 ## O caminho
 
