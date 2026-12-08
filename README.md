@@ -17,10 +17,10 @@ O repositório segue a ordem em que as dúvidas surgem. Primeiro aprendo a conve
 
 ## Como estudo
 
-1. Executo o exercício e anoto o que realmente aconteceu, não só o que o roteiro descreve.
-2. Comparo o resultado com o esperado e investigo qualquer diferença.
-3. Explico com minhas palavras. Se não consigo, volto ao exercício.
-4. Estendo o conceito com algo que o exercício não pediu, na minha própria conta e com atenção ao custo.
+1. Executo o exercício e anoto o que aconteceu.
+2. Comparo o resultado com o esperado e investigo as diferenças.
+3. A partir disso explico o os resultados a partir da minha experiência.
+
 
 ## Próximos passos
 
@@ -36,4 +36,4 @@ A lista completa está em [proximos-passos](proximos-passos/). Em resumo: alarme
 
 Bacco Pires
 
-LinkedIn: [link do seu perfil]
+LinkedIn: (https://www.linkedin.com/in/bacco-pires/)
